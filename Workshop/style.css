@@ -259,3 +259,8 @@ footer p {
     flex-direction: column;
   }
 }
+.welcome {
+  background: var(--light-blue);
+  padding: 2rem;
+}
+
